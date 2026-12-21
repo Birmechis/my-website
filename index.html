@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birmachis Mulugeta — Software Developer</title>
+<meta name="author" content="Birmachis Mulugeta">
+<meta name="description" content="Software developer building thoughtful, reliable digital products. Explore selected full-stack applications, platforms, and developer tools.">
+<meta property="og:title" content="Birmachis Mulugeta — Software Developer">
+<meta property="og:description" content="Thoughtful code. Real-world impact. A selection of software development concept projects.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Birmachis Mulugeta — Software Developer">
+<meta name="twitter:description" content="Thoughtful code. Real-world impact. A selection of software development concept projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f1ea; --bg2:#efe8de; --ink:#1d1a17; --muted:#6f675e; --line:#ddd3c5;
+  --card:#fffdf9; --accent:#e4572e; --accent2:#2f6f62; --violet:#5b4bd6; --gold:#e8b34a;
+  --radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(246,241,234,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:600;letter-spacing:-.01em;text-transform:lowercase}
+.logo span{color:var(--accent)}
+.nav ul{display:flex;gap:26px;list-style:none;align-items:center;font-size:14px}
+.nav ul a:hover{color:var(--accent)}
+.nav sup{font-size:10px;color:var(--muted);margin-left:2px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:var(--ink);color:#fff;font-weight:500;font-size:14px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--accent)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{padding:96px 0 72px;position:relative;overflow:hidden}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 4px rgba(47,111,98,.18)}
+h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(48px,9vw,120px);line-height:.98;letter-spacing:-.025em;margin:26px 0 30px;max-width:11ch}
+h1 em{color:var(--accent)}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end}
+.tag{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.08em;line-height:1.7}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:42ch;margin:18px 0 28px}
+.glyph{position:absolute;right:4%;top:90px;font-family:'JetBrains Mono',monospace;font-size:clamp(70px,13vw,190px);color:var(--accent);opacity:.9;transform:rotate(-8deg);user-select:none;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:rotate(-4deg) translateY(-14px)}}
+
+/* work */
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:44px}
+.section-head h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(32px,5vw,56px);letter-spacing:-.02em}
+.section-head small{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+#work{padding:40px 0 90px}
+.project{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:48px 0;border-top:1px solid var(--line)}
+.project:nth-of-type(even) .shot{order:2}
+.project .meta h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:46px;letter-spacing:-.02em;margin-bottom:6px}
+.project .meta p{color:var(--muted);font-size:17px;margin-bottom:14px}
+.project .meta .kind{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.shot{border-radius:var(--radius);padding:28px;transition:transform .35s}
+.shot:hover{transform:translateY(-6px) rotate(-.4deg)}
+.s-orbit{background:#f3d9c9}.s-pulse{background:#d6e4df}.s-relay{background:#dcd8f4}.s-tempo{background:#f4e6bf}
+.win{background:var(--card);border-radius:16px;box-shadow:0 18px 40px -18px rgba(29,26,23,.35);overflow:hidden;font-size:13px}
+.win-bar{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font-weight:600}
+.win-bar .pill{margin-left:auto;font-size:11px;padding:3px 10px;border-radius:99px;background:var(--bg2);font-weight:500;color:var(--muted)}
+.win-body{padding:18px}
+.win h4{font-family:'Instrument Serif',serif;font-weight:400;font-size:26px;margin-bottom:2px}
+.win .sub{color:var(--muted);font-size:12.5px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.stat{background:var(--bg);border-radius:12px;padding:12px}
+.stat span{display:block;font-size:11px;color:var(--muted)}
+.stat b{font-size:22px;font-weight:600}
+.stat i{font-style:normal;font-size:11px;color:var(--accent2);margin-left:6px}
+.row{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.row .ic{width:30px;height:30px;border-radius:9px;background:var(--bg2);display:grid;place-items:center}
+.row small{display:block;color:var(--muted);font-size:11.5px}
+.row .st{margin-left:auto;font-size:11px;padding:3px 9px;border-radius:99px;background:#fbe3da;color:#b13e1b}
+.row .st.ok{background:#dcefe9;color:var(--accent2)}
+.chart{display:flex;align-items:flex-end;gap:6px;height:90px;margin:10px 0}
+.chart span{flex:1;background:linear-gradient(var(--accent2),#7fb5a8);border-radius:6px 6px 0 0;animation:grow 1.2s ease-out both}
+@keyframes grow{from{height:0!important}}
+.code{font-family:'JetBrains Mono',monospace;font-size:12px;background:#1d1a17;color:#e9e2d6;padding:14px;border-radius:12px;line-height:1.8;margin-bottom:12px}
+.code .n{color:#7b7268;margin-right:12px}.code .k{color:#ff9b73}.code .f{color:#8ed1c0}
+.merge{display:flex;align-items:center;justify-content:space-between;background:#dcefe9;border-radius:12px;padding:12px 14px}
+.merge b{display:block;font-size:15px}
+.merge a{background:var(--ink);color:#fff;padding:8px 14px;border-radius:99px;font-size:12px}
+.chips{display:flex;gap:8px;margin:12px 0}
+.chips span{padding:6px 14px;border-radius:99px;background:var(--bg2);font-size:12px}
+.chips span:first-child{background:var(--ink);color:#fff}
+.next{background:var(--ink);color:#fff;border-radius:14px;padding:16px;margin:12px 0}
+.next small{opacity:.7;font-size:11px;letter-spacing:.08em}
+.next b{display:block;font-size:20px;margin:4px 0 12px;font-family:'Instrument Serif',serif;font-weight:400}
+.next a{background:var(--gold);color:var(--ink);padding:7px 14px;border-radius:99px;font-size:12px;font-weight:600}
+.bigtext{font-family:'Instrument Serif',serif;font-size:30px;line-height:1.1;margin:6px 0 10px}
+
+/* about */
+#about{padding:90px 0;background:var(--ink);color:#f6f1ea;border-radius:36px 36px 0 0}
+#about .eyebrow{color:#a79e92}
+#about h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(36px,6vw,72px);line-height:1.04;letter-spacing:-.02em;margin:20px 0 34px;max-width:16ch}
+#about .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;color:#cfc6b9;font-size:18px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:42px}
+.skills span{border:1px solid #4a443c;padding:9px 18px;border-radius:99px;font-size:14px;transition:.2s}
+.skills span:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* contact */
+#contact{background:var(--ink);color:#f6f1ea;padding:40px 0 70px;text-align:center}
+#contact .box{background:var(--accent);color:#fff;border-radius:34px;padding:76px 24px}
+#contact small{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.12em}
+#contact h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(42px,8vw,96px);letter-spacing:-.02em;margin:14px 0 30px;line-height:1}
+#contact .btn{background:#fff;color:var(--ink)}
+#contact .btn:hover{background:var(--ink);color:#fff}
+footer{background:var(--ink);color:#a79e92;padding:0 0 40px;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid #3a352f;padding-top:24px}
+.note{background:var(--ink);color:#6f675e;text-align:center;font-size:12px;padding-bottom:26px}
+
+.reveal{opacity:0;transform:translateY(26px);transition:.8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:860px){
+  .hero-grid,.project,#about .cols{grid-template-columns:1fr}
+  .project:nth-of-type(even) .shot{order:0}
+  .glyph{display:none}
+  .nav ul li:not(:last-child){display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.ph{background:var(--bg2);border-radius:8px;height:12px;margin-bottom:12px}
+.ph-title{height:26px;width:55%;margin-bottom:16px}.ph-line.short{width:70%}.ph-block{height:90px;border-radius:12px;margin:18px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#">birmachis mulugeta<span>✳</span></a>
+    <ul>
+      <li><a href="#work">Work<sup>04</sup></a></li>
+      <li><a href="#about">About</a></li>
+      <li><a class="btn" href="#contact">Let’s talk</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow"><span class="dot"></span> Software developer &amp; creative problem solver <span>·</span> Open to full-time opportunities</div>
+    <h1>Thoughtful code. <em>Real-world</em> impact.</h1>
+    <div class="glyph" aria-hidden="true">&lt;/&gt;</div>
+    <div class="hero-grid">
+      <div>
+        <div class="tag">BUILD WITH PURPOSE.<br>SHIP WITH CARE.</div>
+        <p class="lead">I’m Birmachis, a software developer turning complex problems into useful, reliable digital products.</p>
+        <a class="btn" href="#work">Explore my work ↓</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Selected work</h2>
+      <small>Placeholder projects. Add your own</small>
+    </div>
+
+    <article class="project reveal">
+      <div class="shot s-orbit">
+        <div class="win">
+          <div class="win-bar">Project one <span class="pill">Add screenshot</span></div>
+          <div class="win-body">
+            <div class="ph ph-title"></div>
+            <div class="ph ph-line"></div>
+            <div class="ph ph-line short"></div>
+            <div class="ph ph-block"></div>
+            <div class="ph ph-line"></div>
+          </div>
+        </div>
+      </div>
+      <div class="meta"><span class="kind">Project type · Year</span><h3>Project name one</h3><p>One sentence on what it does and who it helps. Replace this with your own project.</p></div>
+    </article>
+    <article class="project reveal">
+      <div class="shot s-pulse">
+        <div class="win">
+          <div class="win-bar">Project two <span class="pill">Add screenshot</span></div>
+          <div class="win-body">
+            <div class="ph ph-title"></div>
+            <div class="ph ph-line"></div>
+            <div class="ph ph-line short"></div>
+            <div class="ph ph-block"></div>
+            <div class="ph ph-line"></div>
+          </div>
+        </div>
+      </div>
+      <div class="meta"><span class="kind">Project type · Year</span><h3>Project name two</h3><p>One sentence on what it does and who it helps. Replace this with your own project.</p></div>
+    </article>
+    <article class="project reveal">
+      <div class="shot s-relay">
+        <div class="win">
+          <div class="win-bar">Project three <span class="pill">Add screenshot</span></div>
+          <div class="win-body">
+            <div class="ph ph-title"></div>
+            <div class="ph ph-line"></div>
+            <div class="ph ph-line short"></div>
+            <div class="ph ph-block"></div>
+            <div class="ph ph-line"></div>
+          </div>
+        </div>
+      </div>
+      <div class="meta"><span class="kind">Project type · Year</span><h3>Project name three</h3><p>One sentence on what it does and who it helps. Replace this with your own project.</p></div>
+    </article>
+    <article class="project reveal">
+      <div class="shot s-tempo">
+        <div class="win">
+          <div class="win-bar">Project four <span class="pill">Add screenshot</span></div>
+          <div class="win-body">
+            <div class="ph ph-title"></div>
+            <div class="ph ph-line"></div>
+            <div class="ph ph-line short"></div>
+            <div class="ph ph-block"></div>
+            <div class="ph ph-line"></div>
+          </div>
+        </div>
+      </div>
+      <div class="meta"><span class="kind">Project type · Year</span><h3>Project name four</h3><p>One sentence on what it does and who it helps. Replace this with your own project.</p></div>
+    </article>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow">A little about me &nbsp;&lt;/&gt;</div>
+    <h2 class="reveal">Good software starts with a little curiosity.</h2>
+    <div class="cols reveal">
+      <p>I’m a software developer who cares about the details — and the people using the product. I turn complex requirements into clear, maintainable solutions that feel simple from the outside.</p>
+      <p>My approach is collaborative, thoughtful, and grounded in a simple idea: build what matters, and build it well. I’m looking for a full-time role with a team that values curiosity, quality, and shared learning.</p>
+    </div>
+    <div class="skills reveal">
+      <span>Python</span><span>Flask</span><span>API development</span><span>Git/GitHub</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="box reveal">
+      <small>LOOKING FOR YOUR NEXT DEVELOPER?</small>
+      <h2>Let’s build what’s next.</h2>
+      <a class="btn" href="mailto:bgmule4@gmail.com">bgmule4@gmail.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Birmachis Mulugeta</span>
+    <span>Built with curiosity. And clean code.</span>
+    <a href="#">Back to top ↑</a>
+  </div>
+</footer>
+<div class="note">Preview portfolio · Sample biography, skills, and software concept projects</div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
